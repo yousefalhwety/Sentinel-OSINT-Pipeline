@@ -985,3 +985,9 @@ https://proton.me/business/blog/contractor-onboarding
 https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html
 https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html
 https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html
+https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html
+https://ooni.org/post/2026-ooni-anonymous-credentials-security-audit/
+https://proton.me/business/blog/cloud-act-cloud-provider
+https://proton.me/business/blog/remote-work-password-management
+https://proton.me/business/blog/us-tech-dependence-audit
