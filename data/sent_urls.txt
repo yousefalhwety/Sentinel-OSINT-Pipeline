@@ -991,3 +991,7 @@ https://ooni.org/post/2026-ooni-anonymous-credentials-security-audit/
 https://proton.me/business/blog/cloud-act-cloud-provider
 https://proton.me/business/blog/remote-work-password-management
 https://proton.me/business/blog/us-tech-dependence-audit
+https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
+https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
+https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
+https://7asecurity.com/blog/preparing-for-dora-tlpt/
