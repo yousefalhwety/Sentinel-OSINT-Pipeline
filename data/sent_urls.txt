@@ -995,3 +995,9 @@ https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
 https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
 https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
 https://7asecurity.com/blog/preparing-for-dora-tlpt/
+https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+https://blog.torproject.org/arti_2_9_0_released/
+https://proton.me/blog/best-messaging-apps-privacy
+https://proton.me/blog/introducing-mobile-email-content-search
