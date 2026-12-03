@@ -1001,3 +1001,11 @@ https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
 https://blog.torproject.org/arti_2_9_0_released/
 https://proton.me/blog/best-messaging-apps-privacy
 https://proton.me/blog/introducing-mobile-email-content-search
+https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html
+https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
+https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
+https://blog.torproject.org/new-alpha-release-tor-browser-170a1/
+https://proton.me/business/blog/move-passwords-off-spreadsheets
+https://proton.me/business/blog/proton-pass-basic
+https://proton.me/business/blog/password-manager-adoption-techniques
