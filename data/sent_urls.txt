@@ -1012,3 +1012,6 @@ https://proton.me/business/blog/password-manager-adoption-techniques
 https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
 https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
 https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
+https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
+https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
