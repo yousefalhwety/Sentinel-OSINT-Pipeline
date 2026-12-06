@@ -1015,3 +1015,5 @@ https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html
 https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
 https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
 https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
