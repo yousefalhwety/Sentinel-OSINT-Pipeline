@@ -1024,3 +1024,10 @@ https://proton.me/business/blog/compare-free-password-managers
 https://proton.me/business/blog/client-meetings
 https://proton.me/business/blog/invoice-fraud
 https://7asecurity.com/blog/iso-27001-certification-testing/
+https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
+https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html
+https://blog.torproject.org/new-release-tor-browser-1604/
+https://proton.me/business/blog/nis2-access-control-update
+https://proton.me/business/blog/remote-access-trojan
+https://proton.me/business/blog/ransomware-as-a-service
