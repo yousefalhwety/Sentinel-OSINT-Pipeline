@@ -1031,3 +1031,11 @@ https://blog.torproject.org/new-release-tor-browser-1604/
 https://proton.me/business/blog/nis2-access-control-update
 https://proton.me/business/blog/remote-access-trojan
 https://proton.me/business/blog/ransomware-as-a-service
+https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
+https://blog.torproject.org/new-release-tails-7_19/
+https://proton.me/blog/worst-christmas-gifts-for-privacy
+https://proton.me/business/blog/major-ransomware-attacks-lessons
+https://proton.me/business/blog/wifi-protected-access-business
