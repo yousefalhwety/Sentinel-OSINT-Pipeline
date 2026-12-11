@@ -1045,3 +1045,7 @@ https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
 https://proton.me/blog/no-caller-id
 https://proton.me/blog/eu-piracy-watch-list
 https://proton.me/blog/lumo-code-api
+https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
