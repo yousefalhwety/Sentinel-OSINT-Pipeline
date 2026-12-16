@@ -1059,3 +1059,9 @@ https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
 https://proton.me/business/blog/holiday-scams-for-businesses
 https://proton.me/blog/not-my-spotify-wrapped
 https://7asecurity.com/blog/public-pentest-reports/
+https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
+https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+https://proton.me/blog/spotify-vs-apple-music-privacy
+https://proton.me/business/blog/indigo-azure-outage
+https://proton.me/blog/laliga-appeal
