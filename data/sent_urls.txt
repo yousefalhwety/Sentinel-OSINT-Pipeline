@@ -1065,3 +1065,9 @@ https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
 https://proton.me/blog/spotify-vs-apple-music-privacy
 https://proton.me/business/blog/indigo-azure-outage
 https://proton.me/blog/laliga-appeal
+https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
+https://thehackernews.com/2026/12/rebuild-planet.html
+https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
+https://proton.me/blog/what-is-sim-binding
+https://proton.me/business/blog/proton-business-roadmap-2027
