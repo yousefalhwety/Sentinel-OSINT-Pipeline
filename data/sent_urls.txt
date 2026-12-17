@@ -1071,3 +1071,8 @@ https://thehackernews.com/2026/12/rebuild-planet.html
 https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
 https://proton.me/blog/what-is-sim-binding
 https://proton.me/business/blog/proton-business-roadmap-2027
+https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html
+https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
+https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html
+https://blog.torproject.org/new-alpha-release-tor-browser-170a2/
+https://proton.me/blog/2026-lifetime-account-charity-fundraiser
