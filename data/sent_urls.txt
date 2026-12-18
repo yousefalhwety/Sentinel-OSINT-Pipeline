@@ -1076,3 +1076,7 @@ https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
 https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html
 https://blog.torproject.org/new-alpha-release-tor-browser-170a2/
 https://proton.me/blog/2026-lifetime-account-charity-fundraiser
+https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
+https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
+https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
+https://blog.torproject.org/new-release-tails-7_19_1/
