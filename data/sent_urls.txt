@@ -1087,3 +1087,10 @@ https://ooni.org/post/2026-fundraising-campaign/
 https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html
 https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html
 https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html
+https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
+https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
+https://proton.me/blog/proton-translate
+https://7asecurity.com/blog/subdomain-takeover-guide-claiming-assets/
+https://7asecurity.com/blog/open-source-security-audit-checklist/
