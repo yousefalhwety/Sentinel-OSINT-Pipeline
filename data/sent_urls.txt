@@ -1094,3 +1094,7 @@ https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
 https://proton.me/blog/proton-translate
 https://7asecurity.com/blog/subdomain-takeover-guide-claiming-assets/
 https://7asecurity.com/blog/open-source-security-audit-checklist/
+https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html
+https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html
+https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html
+https://proton.me/blog/fisa-section-702-extension
