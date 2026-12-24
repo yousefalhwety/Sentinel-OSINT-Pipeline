@@ -1098,3 +1098,6 @@ https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html
 https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html
 https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html
 https://proton.me/blog/fisa-section-702-extension
+https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
+https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
