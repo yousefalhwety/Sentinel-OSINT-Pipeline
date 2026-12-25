@@ -1101,3 +1101,6 @@ https://proton.me/blog/fisa-section-702-extension
 https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
 https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
 https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
+https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
