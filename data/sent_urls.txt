@@ -1104,3 +1104,6 @@ https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html
 https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
 https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
 https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
