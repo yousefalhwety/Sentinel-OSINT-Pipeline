@@ -1107,3 +1107,10 @@ https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
 https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
 https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
 https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
+https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+https://proton.me/blog/south-korea-ai-site-blocker
+https://proton.me/blog/california-new-york-online-age-check
+https://7asecurity.com/blog/what-does-vapt-mean/
+https://7asecurity.com/blog/penetration-testing-report/
