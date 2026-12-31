@@ -1121,3 +1121,7 @@ https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
 https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html
 https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html
 https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
+https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
+https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+https://proton.me/blog/grapheneos-privacy-phone
