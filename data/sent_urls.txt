@@ -1125,3 +1125,6 @@ https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
 https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
 https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
 https://proton.me/blog/grapheneos-privacy-phone
+https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
